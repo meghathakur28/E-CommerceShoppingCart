@@ -1,0 +1,14 @@
+D:\.net\CakeWorld\obj\Debug\net10.0\CakeWorld.GeneratedMSBuildEditorConfig.editorconfig
+D:\.net\CakeWorld\obj\Debug\net10.0\CakeWorld.AssemblyInfoInputs.cache
+D:\.net\CakeWorld\obj\Debug\net10.0\CakeWorld.AssemblyInfo.cs
+D:\.net\CakeWorld\obj\Debug\net10.0\CakeWorld.csproj.CoreCompileInputs.cache
+D:\.net\CakeWorld\bin\Debug\net10.0\CakeWorld.exe
+D:\.net\CakeWorld\bin\Debug\net10.0\CakeWorld.deps.json
+D:\.net\CakeWorld\bin\Debug\net10.0\CakeWorld.runtimeconfig.json
+D:\.net\CakeWorld\bin\Debug\net10.0\CakeWorld.dll
+D:\.net\CakeWorld\bin\Debug\net10.0\CakeWorld.pdb
+D:\.net\CakeWorld\obj\Debug\net10.0\CakeWorld.dll
+D:\.net\CakeWorld\obj\Debug\net10.0\refint\CakeWorld.dll
+D:\.net\CakeWorld\obj\Debug\net10.0\CakeWorld.pdb
+D:\.net\CakeWorld\obj\Debug\net10.0\CakeWorld.genruntimeconfig.cache
+D:\.net\CakeWorld\obj\Debug\net10.0\ref\CakeWorld.dll

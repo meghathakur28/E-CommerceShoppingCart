@@ -1,0 +1,14 @@
+D:\.net\CandyCraze\obj\Debug\net10.0\CandyCraze.GeneratedMSBuildEditorConfig.editorconfig
+D:\.net\CandyCraze\obj\Debug\net10.0\CandyCraze.AssemblyInfoInputs.cache
+D:\.net\CandyCraze\obj\Debug\net10.0\CandyCraze.AssemblyInfo.cs
+D:\.net\CandyCraze\obj\Debug\net10.0\CandyCraze.csproj.CoreCompileInputs.cache
+D:\.net\CandyCraze\bin\Debug\net10.0\CandyCraze.exe
+D:\.net\CandyCraze\bin\Debug\net10.0\CandyCraze.deps.json
+D:\.net\CandyCraze\bin\Debug\net10.0\CandyCraze.runtimeconfig.json
+D:\.net\CandyCraze\bin\Debug\net10.0\CandyCraze.dll
+D:\.net\CandyCraze\bin\Debug\net10.0\CandyCraze.pdb
+D:\.net\CandyCraze\obj\Debug\net10.0\CandyCraze.dll
+D:\.net\CandyCraze\obj\Debug\net10.0\refint\CandyCraze.dll
+D:\.net\CandyCraze\obj\Debug\net10.0\CandyCraze.pdb
+D:\.net\CandyCraze\obj\Debug\net10.0\CandyCraze.genruntimeconfig.cache
+D:\.net\CandyCraze\obj\Debug\net10.0\ref\CandyCraze.dll

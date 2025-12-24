@@ -1,0 +1,14 @@
+D:\.net\Student Management System\bin\Debug\net10.0\Student Management System.exe
+D:\.net\Student Management System\bin\Debug\net10.0\Student Management System.deps.json
+D:\.net\Student Management System\bin\Debug\net10.0\Student Management System.runtimeconfig.json
+D:\.net\Student Management System\bin\Debug\net10.0\Student Management System.dll
+D:\.net\Student Management System\bin\Debug\net10.0\Student Management System.pdb
+D:\.net\Student Management System\obj\Debug\net10.0\Student Management System.GeneratedMSBuildEditorConfig.editorconfig
+D:\.net\Student Management System\obj\Debug\net10.0\Student Management System.AssemblyInfoInputs.cache
+D:\.net\Student Management System\obj\Debug\net10.0\Student Management System.AssemblyInfo.cs
+D:\.net\Student Management System\obj\Debug\net10.0\Student Management System.csproj.CoreCompileInputs.cache
+D:\.net\Student Management System\obj\Debug\net10.0\Student Management System.dll
+D:\.net\Student Management System\obj\Debug\net10.0\refint\Student Management System.dll
+D:\.net\Student Management System\obj\Debug\net10.0\Student Management System.pdb
+D:\.net\Student Management System\obj\Debug\net10.0\Student Management System.genruntimeconfig.cache
+D:\.net\Student Management System\obj\Debug\net10.0\ref\Student Management System.dll

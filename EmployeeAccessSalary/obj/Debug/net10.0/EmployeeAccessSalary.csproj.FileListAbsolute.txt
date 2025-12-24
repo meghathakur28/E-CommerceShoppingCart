@@ -1,0 +1,14 @@
+D:\.net\EmployeeAccessSalary\obj\Debug\net10.0\EmployeeAccessSalary.GeneratedMSBuildEditorConfig.editorconfig
+D:\.net\EmployeeAccessSalary\obj\Debug\net10.0\EmployeeAccessSalary.AssemblyInfoInputs.cache
+D:\.net\EmployeeAccessSalary\obj\Debug\net10.0\EmployeeAccessSalary.AssemblyInfo.cs
+D:\.net\EmployeeAccessSalary\obj\Debug\net10.0\EmployeeAccessSalary.csproj.CoreCompileInputs.cache
+D:\.net\EmployeeAccessSalary\bin\Debug\net10.0\EmployeeAccessSalary.exe
+D:\.net\EmployeeAccessSalary\bin\Debug\net10.0\EmployeeAccessSalary.deps.json
+D:\.net\EmployeeAccessSalary\bin\Debug\net10.0\EmployeeAccessSalary.runtimeconfig.json
+D:\.net\EmployeeAccessSalary\bin\Debug\net10.0\EmployeeAccessSalary.dll
+D:\.net\EmployeeAccessSalary\bin\Debug\net10.0\EmployeeAccessSalary.pdb
+D:\.net\EmployeeAccessSalary\obj\Debug\net10.0\EmployeeAccessSalary.dll
+D:\.net\EmployeeAccessSalary\obj\Debug\net10.0\refint\EmployeeAccessSalary.dll
+D:\.net\EmployeeAccessSalary\obj\Debug\net10.0\EmployeeAccessSalary.pdb
+D:\.net\EmployeeAccessSalary\obj\Debug\net10.0\EmployeeAccessSalary.genruntimeconfig.cache
+D:\.net\EmployeeAccessSalary\obj\Debug\net10.0\ref\EmployeeAccessSalary.dll

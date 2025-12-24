@@ -1,0 +1,14 @@
+D:\.net\Conditions\obj\Debug\net10.0\Conditions.GeneratedMSBuildEditorConfig.editorconfig
+D:\.net\Conditions\obj\Debug\net10.0\Conditions.AssemblyInfoInputs.cache
+D:\.net\Conditions\obj\Debug\net10.0\Conditions.AssemblyInfo.cs
+D:\.net\Conditions\obj\Debug\net10.0\Conditions.csproj.CoreCompileInputs.cache
+D:\.net\Conditions\bin\Debug\net10.0\Conditions.exe
+D:\.net\Conditions\bin\Debug\net10.0\Conditions.deps.json
+D:\.net\Conditions\bin\Debug\net10.0\Conditions.runtimeconfig.json
+D:\.net\Conditions\bin\Debug\net10.0\Conditions.dll
+D:\.net\Conditions\bin\Debug\net10.0\Conditions.pdb
+D:\.net\Conditions\obj\Debug\net10.0\Conditions.dll
+D:\.net\Conditions\obj\Debug\net10.0\refint\Conditions.dll
+D:\.net\Conditions\obj\Debug\net10.0\Conditions.pdb
+D:\.net\Conditions\obj\Debug\net10.0\Conditions.genruntimeconfig.cache
+D:\.net\Conditions\obj\Debug\net10.0\ref\Conditions.dll

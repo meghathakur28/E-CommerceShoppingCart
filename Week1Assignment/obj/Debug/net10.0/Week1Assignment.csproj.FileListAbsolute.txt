@@ -1,0 +1,14 @@
+D:\.net\Week1Assignment\obj\Debug\net10.0\Week1Assignment.GeneratedMSBuildEditorConfig.editorconfig
+D:\.net\Week1Assignment\obj\Debug\net10.0\Week1Assignment.AssemblyInfoInputs.cache
+D:\.net\Week1Assignment\obj\Debug\net10.0\Week1Assignment.AssemblyInfo.cs
+D:\.net\Week1Assignment\obj\Debug\net10.0\Week1Assignment.csproj.CoreCompileInputs.cache
+D:\.net\Week1Assignment\bin\Debug\net10.0\Week1Assignment.exe
+D:\.net\Week1Assignment\bin\Debug\net10.0\Week1Assignment.deps.json
+D:\.net\Week1Assignment\bin\Debug\net10.0\Week1Assignment.runtimeconfig.json
+D:\.net\Week1Assignment\bin\Debug\net10.0\Week1Assignment.dll
+D:\.net\Week1Assignment\bin\Debug\net10.0\Week1Assignment.pdb
+D:\.net\Week1Assignment\obj\Debug\net10.0\Week1Assignment.dll
+D:\.net\Week1Assignment\obj\Debug\net10.0\refint\Week1Assignment.dll
+D:\.net\Week1Assignment\obj\Debug\net10.0\Week1Assignment.pdb
+D:\.net\Week1Assignment\obj\Debug\net10.0\Week1Assignment.genruntimeconfig.cache
+D:\.net\Week1Assignment\obj\Debug\net10.0\ref\Week1Assignment.dll

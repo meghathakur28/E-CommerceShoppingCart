@@ -1,0 +1,14 @@
+D:\.net\BejoyComputer\obj\Debug\net10.0\BejoyComputer.GeneratedMSBuildEditorConfig.editorconfig
+D:\.net\BejoyComputer\obj\Debug\net10.0\BejoyComputer.AssemblyInfoInputs.cache
+D:\.net\BejoyComputer\obj\Debug\net10.0\BejoyComputer.AssemblyInfo.cs
+D:\.net\BejoyComputer\obj\Debug\net10.0\BejoyComputer.csproj.CoreCompileInputs.cache
+D:\.net\BejoyComputer\bin\Debug\net10.0\BejoyComputer.exe
+D:\.net\BejoyComputer\bin\Debug\net10.0\BejoyComputer.deps.json
+D:\.net\BejoyComputer\bin\Debug\net10.0\BejoyComputer.runtimeconfig.json
+D:\.net\BejoyComputer\bin\Debug\net10.0\BejoyComputer.dll
+D:\.net\BejoyComputer\bin\Debug\net10.0\BejoyComputer.pdb
+D:\.net\BejoyComputer\obj\Debug\net10.0\BejoyComputer.dll
+D:\.net\BejoyComputer\obj\Debug\net10.0\refint\BejoyComputer.dll
+D:\.net\BejoyComputer\obj\Debug\net10.0\BejoyComputer.pdb
+D:\.net\BejoyComputer\obj\Debug\net10.0\BejoyComputer.genruntimeconfig.cache
+D:\.net\BejoyComputer\obj\Debug\net10.0\ref\BejoyComputer.dll
