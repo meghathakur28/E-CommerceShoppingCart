@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\.net\\E-commerceShoppingCart\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{34E58E5E-B857-414C-9D94-1670D9F625E9}|E-commerceShoppingCart\\E-commerceShoppingCart.csproj|d:\\.net\\e-commerceshoppingcart\\e-commerceshoppingcart\\shoppingcart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34E58E5E-B857-414C-9D94-1670D9F625E9}|E-commerceShoppingCart\\E-commerceShoppingCart.csproj|solutionrelative:e-commerceshoppingcart\\shoppingcart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34E58E5E-B857-414C-9D94-1670D9F625E9}|E-commerceShoppingCart\\E-commerceShoppingCart.csproj|d:\\.net\\e-commerceshoppingcart\\e-commerceshoppingcart\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34E58E5E-B857-414C-9D94-1670D9F625E9}|E-commerceShoppingCart\\E-commerceShoppingCart.csproj|solutionrelative:e-commerceshoppingcart\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34E58E5E-B857-414C-9D94-1670D9F625E9}|E-commerceShoppingCart\\E-commerceShoppingCart.csproj|d:\\.net\\e-commerceshoppingcart\\e-commerceshoppingcart\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34E58E5E-B857-414C-9D94-1670D9F625E9}|E-commerceShoppingCart\\E-commerceShoppingCart.csproj|solutionrelative:e-commerceshoppingcart\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ShoppingCart.cs",
+              "DocumentMoniker": "D:\\.net\\E-commerceShoppingCart\\E-commerceShoppingCart\\ShoppingCart.cs",
+              "RelativeDocumentMoniker": "E-commerceShoppingCart\\ShoppingCart.cs",
+              "ToolTip": "D:\\.net\\E-commerceShoppingCart\\E-commerceShoppingCart\\ShoppingCart.cs",
+              "RelativeToolTip": "E-commerceShoppingCart\\ShoppingCart.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwCMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T05:31:16.288Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Product.cs",
+              "DocumentMoniker": "D:\\.net\\E-commerceShoppingCart\\E-commerceShoppingCart\\Product.cs",
+              "RelativeDocumentMoniker": "E-commerceShoppingCart\\Product.cs",
+              "ToolTip": "D:\\.net\\E-commerceShoppingCart\\E-commerceShoppingCart\\Product.cs",
+              "RelativeToolTip": "E-commerceShoppingCart\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T05:29:23.382Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\.net\\E-commerceShoppingCart\\E-commerceShoppingCart\\Program.cs",
+              "RelativeDocumentMoniker": "E-commerceShoppingCart\\Program.cs",
+              "ToolTip": "D:\\.net\\E-commerceShoppingCart\\E-commerceShoppingCart\\Program.cs",
+              "RelativeToolTip": "E-commerceShoppingCart\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T05:26:13.144Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
